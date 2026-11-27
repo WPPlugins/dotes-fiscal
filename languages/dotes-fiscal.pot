@@ -1,0 +1,1593 @@
+# Copyright (C) 2026 Dotes
+# This file is distributed under the GPLv2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Dotes Fiscal 1.1.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/dotes-fiscal\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-26T12:01:40+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: dotes-fiscal\n"
+
+#. Plugin Name of the plugin
+#: dotes-fiscal.php
+#: includes/class-dotes-fiscal-admin-page.php:92
+#: includes/class-dotes-fiscal-admin-page.php:93
+#: includes/class-dotes-fiscal-admin-page.php:143
+msgid "Dotes Fiscal"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: dotes-fiscal.php
+msgid "https://dotes.com.br/plugins/dotes-fiscal-nfe/"
+msgstr ""
+
+#. Description of the plugin
+#: dotes-fiscal.php
+msgid "Brazilian fiscal data for WooCommerce: NCM, origin, CEST, CFOP, IBS/CBS tax classification and more on products and variations, bulk editing, an A1 digital certificate monitor with expiry alerts and a \"ready for NF-e\" store checklist."
+msgstr ""
+
+#. Author of the plugin
+#: dotes-fiscal.php
+#: includes/class-dotes-fiscal-admin-page.php:139
+msgid "Dotes"
+msgstr ""
+
+#. Author URI of the plugin
+#: dotes-fiscal.php
+msgid "https://dotes.com.br/"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:41
+msgid "Ready for NF-e?"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:45
+#: templates/tab-support.php:38
+msgid "Products"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:49
+#: templates/tab-support.php:31
+#: templates/tab-support.php:52
+msgid "Certificate"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:53
+#: includes/class-dotes-fiscal-admin-page.php:127
+msgid "Settings"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:58
+msgid "Dotes NF-e"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:62
+msgid "Support"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:144
+msgid "Fiscal data of the catalog and the A1 certificate, ready for any NF-e issuer"
+msgstr ""
+
+#. translators: %d: number of items.
+#: includes/class-dotes-fiscal-admin-page.php:152
+#, php-format
+msgid "%d item to fix"
+msgid_plural "%d items to fix"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of items.
+#: includes/class-dotes-fiscal-admin-page.php:159
+#, php-format
+msgid "%d item to review"
+msgid_plural "%d items to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dotes-fiscal-admin-page.php:163
+#: includes/class-dotes-fiscal-onboarding.php:59
+msgid "Store ready for NF-e"
+msgstr ""
+
+#: includes/class-dotes-fiscal-admin-page.php:179
+msgid "Save settings"
+msgstr ""
+
+#: includes/class-dotes-fiscal-bulk.php:40
+#: templates/tab-catalog.php:58
+#: templates/tab-catalog.php:67
+msgid "— No change —"
+msgstr ""
+
+#: includes/class-dotes-fiscal-bulk.php:41
+#: includes/class-dotes-fiscal-product-panel.php:204
+msgid "Fiscal data"
+msgstr ""
+
+#: includes/class-dotes-fiscal-bulk.php:48
+#: includes/class-dotes-fiscal-product-panel.php:231
+#: templates/tab-catalog.php:62
+#: templates/tab-support.php:14
+msgid "Yes"
+msgstr ""
+
+#: includes/class-dotes-fiscal-bulk.php:49
+#: includes/class-dotes-fiscal-product-panel.php:232
+#: templates/tab-catalog.php:63
+#: templates/tab-support.php:15
+msgid "No"
+msgstr ""
+
+#: includes/class-dotes-fiscal-bulk.php:103
+#: includes/class-dotes-fiscal-certificate.php:203
+#: includes/class-dotes-fiscal-expiry.php:201
+#: includes/class-dotes-fiscal-onboarding.php:219
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-dotes-fiscal-bulk.php:169
+#: assets/js/admin-tools.js:80
+msgid "Fill at least one field to apply."
+msgstr ""
+
+#. translators: 1: CST code, 2: CST description.
+#: includes/class-dotes-fiscal-bulk.php:239
+#, php-format
+msgid "CST %1$s – %2$s"
+msgstr ""
+
+#: includes/class-dotes-fiscal-bulk.php:240
+msgid "Only for some NCM codes"
+msgstr ""
+
+#: includes/class-dotes-fiscal-catalog.php:44
+#: templates/tab-diagnostic.php:14
+msgid "OK"
+msgstr ""
+
+#: includes/class-dotes-fiscal-catalog.php:45
+msgid "Missing NCM and origin"
+msgstr ""
+
+#: includes/class-dotes-fiscal-catalog.php:46
+msgid "Missing NCM"
+msgstr ""
+
+#: includes/class-dotes-fiscal-catalog.php:47
+msgid "Missing origin"
+msgstr ""
+
+#: includes/class-dotes-fiscal-catalog.php:48
+msgid "Invalid NCM"
+msgstr ""
+
+#: includes/class-dotes-fiscal-catalog.php:49
+msgid "Not needed"
+msgstr ""
+
+#. translators: 1: description of the classification, 2: CST code, 3: CST description.
+#: includes/class-dotes-fiscal-cclasstrib.php:129
+#, php-format
+msgid "%1$s (CST %2$s – %3$s)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-cclasstrib.php:189
+#: includes/class-dotes-fiscal-fields.php:216
+msgid "The tax classification (cClassTrib) must have 6 digits."
+msgstr ""
+
+#. translators: %s: classification code.
+#: includes/class-dotes-fiscal-cclasstrib.php:197
+#, php-format
+msgid "The classification %s is not in the official IBS/CBS table in force. Check the code with your accountant."
+msgstr ""
+
+#. translators: %s: classification code.
+#: includes/class-dotes-fiscal-cclasstrib.php:201
+#, php-format
+msgid "The classification %s is only for services (NBS), not for goods."
+msgstr ""
+
+#. translators: %s: classification code.
+#: includes/class-dotes-fiscal-cclasstrib.php:206
+#, php-format
+msgid "The classification %s only applies to some NCM codes: fill in the NCM of the product to check it."
+msgstr ""
+
+#. translators: 1: classification code, 2: its description, 3: NCM.
+#: includes/class-dotes-fiscal-cclasstrib.php:210
+#, php-format
+msgid "The classification %1$s (%2$s) only applies to the NCM codes of its list; the NCM %3$s is not in it."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:41
+msgid "The OpenSSL extension of PHP is not available on this server. Ask your host to enable it."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:44
+msgid "The certificate file is empty."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:47
+msgid "This file is not an A1 certificate. Upload the .pfx or .p12 file you received from the certificate authority. A3 certificates (token or smart card) cannot be uploaded."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:64
+msgid "The file opened, but it has no private key. It is not an A1 certificate: export it again including the private key."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:69
+msgid "The certificate inside the file could not be read."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:102
+msgid "This certificate is protected with an old cipher (RC2-40) that the OpenSSL (version 3 or newer) of your server refuses. The password may be right: the problem is the cipher. Export the certificate again with AES on a computer, then upload the new file:"
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:105
+msgid "Delete temp.pem right after: it has the private key without a password. On Windows, you can also import the certificate and export it again with \"AES256-SHA256\" encryption."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:109
+msgid "Wrong password: the certificate did not open with it. Type the password you set when you exported or bought the certificate."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate-reader.php:111
+msgid "The certificate could not be opened. Check the password and whether the file is complete (download it again if needed)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate.php:227
+msgid "Choose the certificate file (.pfx or .p12) to upload."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate.php:231
+msgid "The file must be an A1 certificate with the .pfx or .p12 extension (a few kilobytes)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate.php:244
+msgid "The password used is the one of the DOTES_NFE_CERT_SENHA constant in wp-config.php."
+msgstr ""
+
+#. translators: %s: expiry date.
+#: includes/class-dotes-fiscal-certificate.php:252
+#, php-format
+msgid "This certificate expired on %s. Renew it with your certificate authority and upload the new file."
+msgstr ""
+
+#. translators: 1: CNPJ of the certificate, 2: CNPJ of the store.
+#: includes/class-dotes-fiscal-certificate.php:260
+#, php-format
+msgid "This certificate belongs to CNPJ %1$s, but the store CNPJ in Settings is %2$s. Upload the certificate of the store company, or correct the CNPJ in Settings first."
+msgstr ""
+
+#. translators: 1: CNPJ of the certificate, 2: CNPJ of the store.
+#: includes/class-dotes-fiscal-certificate.php:264
+#, php-format
+msgid "The certificate is of CNPJ %1$s and the store CNPJ is %2$s: same company, another establishment. SEFAZ accepts it, but confirm with your accountant."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate.php:268
+msgid "The certificate is valid, but the private folder is not writable. Check the permissions of the folder shown below."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate.php:285
+msgid "Certificate saved. It was read successfully."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate.php:347
+msgid "Password saved. The certificate opens with it."
+msgstr ""
+
+#: includes/class-dotes-fiscal-certificate.php:358
+msgid "Certificate removed from the site."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:89
+msgid "Store address"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:91
+msgid "Complete the address"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:100
+msgid "The store country is not Brazil. Set the country and state of the store in WooCommerce."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:104
+msgid "street"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:107
+msgid "city"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:110
+msgid "state"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:113
+msgid "postcode (CEP)"
+msgstr ""
+
+#. translators: %s: list of missing parts.
+#: includes/class-dotes-fiscal-diagnostic.php:117
+#, php-format
+msgid "Missing: %s."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:120
+msgid "The address has no number. Add the number to the address line (for example \"Rua das Flores, 120\"), or \"S/N\" if there is none."
+msgstr ""
+
+#. translators: 1: city, 2: state.
+#: includes/class-dotes-fiscal-diagnostic.php:123
+#, php-format
+msgid "Complete: %1$s / %2$s."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:132
+msgid "Company data (CNPJ, state registration, legal name)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:135
+#: includes/class-dotes-fiscal-onboarding.php:43
+msgid "Fill in the company data"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:138
+msgid "The store CNPJ is not filled in."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:141
+msgid "The CNPJ is filled in, but the state registration (IE) or the legal name is missing."
+msgstr ""
+
+#. translators: %s: CNPJ.
+#: includes/class-dotes-fiscal-diagnostic.php:144
+#, php-format
+msgid "CNPJ %s."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:153
+#: includes/class-dotes-fiscal-onboarding.php:46
+msgid "Fiscal data of the products"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:157
+msgid "There are no physical products in the store yet."
+msgstr ""
+
+#. translators: %s: number of products.
+#: includes/class-dotes-fiscal-diagnostic.php:161
+#, php-format
+msgid "%s product with NCM and origin."
+msgid_plural "All %s products have NCM and origin."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: products missing data, 2: total products, 3: missing NCM, 4: missing origin, 5: invalid NCM.
+#: includes/class-dotes-fiscal-diagnostic.php:165
+#, php-format
+msgid "%1$s of %2$s products need attention: %3$s without NCM, %4$s without origin, %5$s with an invalid NCM."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:172
+#: includes/class-dotes-fiscal-diagnostic.php:198
+msgid "See the products"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:182
+msgid "Tax classification of the IBS/CBS (tax reform)"
+msgstr ""
+
+#. translators: 1: products with a classification, 2: total products.
+#: includes/class-dotes-fiscal-diagnostic.php:191
+#, php-format
+msgid "%1$s of %2$s products have the classification (cClassTrib). It is not required on the NF-e yet; filling it in now leaves the catalog ready for the tax reform."
+msgstr ""
+
+#. translators: %s: number of products.
+#: includes/class-dotes-fiscal-diagnostic.php:197
+#, php-format
+msgid "%s product has a classification that does not match its NCM or is not in the table."
+msgid_plural "%s products have a classification that does not match their NCM or is not in the table."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:201
+msgid "See the products without it"
+msgstr ""
+
+#. translators: %s: number of products.
+#: includes/class-dotes-fiscal-diagnostic.php:204
+#, php-format
+msgid "%s product has the classification (cClassTrib)."
+msgid_plural "All %s products have the classification (cClassTrib)."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:213
+msgid "Checkout fields: CPF/CNPJ, number and neighborhood"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:217
+msgid "Brazilian Market on WooCommerce is active: the checkout asks for CPF/CNPJ, number and neighborhood."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:225
+msgid "The checkout has the CPF/CNPJ, number and neighborhood fields."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:232
+msgid "An invoice needs the CPF or CNPJ of the customer, the house number and the neighborhood, and the WooCommerce checkout does not ask for them. The free plugin \"Brazilian Market on WooCommerce\" adds these fields (meta keys _billing_cpf, _billing_cnpj, _billing_number and _billing_neighborhood)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:233
+msgid "Activate Brazilian Market on WooCommerce"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:233
+msgid "Get Brazilian Market on WooCommerce"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:261
+#: includes/class-dotes-fiscal-onboarding.php:44
+msgid "A1 digital certificate"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:267
+msgid "No certificate uploaded."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:267
+#: includes/class-dotes-fiscal-onboarding.php:44
+msgid "Upload the certificate"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:269
+msgid "The certificate file is no longer in the private folder."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:269
+msgid "Upload it again"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:271
+#: includes/class-dotes-fiscal-diagnostic.php:276
+#: includes/class-dotes-fiscal-expiry.php:190
+msgid "Upload the renewed certificate"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:273
+msgid "The password of the certificate has to be typed again (the security keys of the site changed)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:273
+msgid "Type the password"
+msgstr ""
+
+#. translators: 1: holder, 2: date.
+#: includes/class-dotes-fiscal-diagnostic.php:279
+#, php-format
+msgid "%1$s, valid until %2$s."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:288
+msgid "Private folder of the certificate"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:293
+msgid "Outside the public folder of the site (DOTES_FISCAL_DIR)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:296
+msgid "Not checked yet."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:296
+#: includes/class-dotes-fiscal-diagnostic.php:302
+#: templates/tab-certificate.php:135
+msgid "Check the folder"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:299
+msgid "Files of the private folder can be downloaded from the web: the server ignores .htaccess (Nginx, for example)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:299
+msgid "See how to protect it"
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:302
+msgid "The site did not answer the check. Check it again or move the folder outside the public folder."
+msgstr ""
+
+#: includes/class-dotes-fiscal-diagnostic.php:304
+#: templates/tab-certificate.php:117
+msgid "Protected: the server refuses downloads from the folder."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-dotes-fiscal-expiry.php:111
+#, php-format
+msgid "The A1 digital certificate of the store expired on %s. Invoices (NF-e) cannot be issued with it."
+msgstr ""
+
+#. translators: %s: date.
+#: includes/class-dotes-fiscal-expiry.php:115
+#, php-format
+msgid "The A1 digital certificate of the store expires today (%s)."
+msgstr ""
+
+#. translators: 1: number of days, 2: date.
+#: includes/class-dotes-fiscal-expiry.php:118
+#, php-format
+msgid "The A1 digital certificate of the store expires in %1$d day, on %2$s."
+msgid_plural "The A1 digital certificate of the store expires in %1$d days, on %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: site name.
+#: includes/class-dotes-fiscal-expiry.php:131
+#, php-format
+msgid "[%s] The digital certificate of the store is expiring"
+msgstr ""
+
+#. translators: %s: site name.
+#: includes/class-dotes-fiscal-expiry.php:134
+#, php-format
+msgid "[%s] The digital certificate of the store expired"
+msgstr ""
+
+#. translators: %s: certificate holder.
+#: includes/class-dotes-fiscal-expiry.php:141
+#, php-format
+msgid "Holder: %s"
+msgstr ""
+
+#. translators: %s: CNPJ.
+#: includes/class-dotes-fiscal-expiry.php:143
+#, php-format
+msgid "CNPJ: %s"
+msgstr ""
+
+#: includes/class-dotes-fiscal-expiry.php:145
+msgid "Renew it with your certificate authority and upload the new .pfx file in Dotes Fiscal > Certificate:"
+msgstr ""
+
+#: includes/class-dotes-fiscal-expiry.php:148
+msgid "This message was sent by the Dotes Fiscal plugin of your store."
+msgstr ""
+
+#: includes/class-dotes-fiscal-expiry.php:187
+msgid "Dotes Fiscal:"
+msgstr ""
+
+#: includes/class-dotes-fiscal-expiry.php:192
+#: includes/class-dotes-fiscal-onboarding.php:206
+msgid "Dismiss"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:42
+#: templates/tab-catalog.php:97
+msgid "NCM"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:43
+msgid "Mercosur Common Nomenclature: 8 digits, with or without dots (for example 9405.29.00). Checked against the official table."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:49
+msgid "Origin"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:50
+msgid "Origin of the goods (0 = domestic). Use 3, 5 or 8 when the product has relevant imported content."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:55
+msgid "CEST"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:56
+msgid "Tax substitution code: 7 digits. Only for products listed in the CEST table; leave empty otherwise."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:62
+msgid "Commercial unit"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:63
+msgid "Unit of sale, up to 6 characters (UN, KG, M, CX...). Empty means UN."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:69
+msgid "GTIN / EAN"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:70
+msgid "Barcode with 8, 12, 13 or 14 digits. Empty means the product has no barcode (\"SEM GTIN\")."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:75
+msgid "CFOP within the state"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:76
+msgid "Only to override the default of your issuer for this product: 4 digits starting with 5 (for example 5102)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:82
+msgid "CFOP to other states"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:83
+msgid "Only to override the default of your issuer for this product: 4 digits starting with 6 (for example 6108)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:89
+msgid "CSOSN"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:90
+msgid "ICMS situation code for companies in the Simples Nacional. Empty uses the default of your issuer (usually 102)."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:95
+msgid "Subject to FCP"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:96
+msgid "Check only if the law of the destination state lists this product as subject to the Poverty Fund (FCP). Confirm with your accountant."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:101
+msgid "cClassTrib (IBS/CBS)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:102
+msgid "cClassTrib of the tax reform: 6 digits from the official table of the Receita Federal (for example 000001, fully taxed). Optional for now. Some classifications only apply to certain NCM codes, and the plugin checks it."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:115
+msgid "0 – Domestic, except codes 3, 4, 5 and 8"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:116
+msgid "1 – Foreign, direct import, except code 6"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:117
+msgid "2 – Foreign, bought in the domestic market, except code 7"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:118
+msgid "3 – Domestic, imported content over 40% and up to 70%"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:119
+msgid "4 – Domestic, made under the basic production processes (PPB)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:120
+msgid "5 – Domestic, imported content up to 40%"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:121
+msgid "6 – Foreign, direct import, no domestic equivalent (CAMEX list)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:122
+msgid "7 – Foreign, bought in the domestic market, no domestic equivalent (CAMEX list)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:123
+msgid "8 – Domestic, imported content over 70%"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:134
+msgid "101 – Taxed, with ICMS credit"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:135
+msgid "102 – Taxed, without ICMS credit"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:136
+msgid "103 – Exempt within the revenue range"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:137
+msgid "201 – With credit and tax substitution (ST)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:138
+msgid "202 – Without credit and with tax substitution (ST)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:139
+msgid "203 – Exempt within the revenue range, with ST"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:140
+msgid "300 – Immune"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:141
+msgid "400 – Not taxed by the Simples Nacional"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:142
+msgid "500 – ICMS already charged by ST or in advance"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:143
+msgid "900 – Other"
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:178
+#: includes/class-dotes-fiscal-product-panel.php:141
+msgid "The NCM must have 8 digits."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:180
+#: includes/class-dotes-fiscal-product-panel.php:141
+msgid "This NCM is not in the official table in force. Check the code with your accountant."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:190
+msgid "The CEST must have 7 digits."
+msgstr ""
+
+#: includes/class-dotes-fiscal-fields.php:201
+msgid "The GTIN must have 8, 12, 13 or 14 digits."
+msgstr ""
+
+#. translators: %s: digit 5 or 6.
+#: includes/class-dotes-fiscal-fields.php:210
+#, php-format
+msgid "The CFOP must have 4 digits and start with %s."
+msgstr ""
+
+#: includes/class-dotes-fiscal-onboarding.php:43
+msgid "Company data"
+msgstr ""
+
+#: includes/class-dotes-fiscal-onboarding.php:46
+msgid "Show the products to fill in"
+msgstr ""
+
+#: includes/class-dotes-fiscal-onboarding.php:60
+msgid "Store address, checkout fields and protected folder are fine."
+msgstr ""
+
+#: includes/class-dotes-fiscal-onboarding.php:62
+msgid "Open the diagnostic"
+msgstr ""
+
+#. translators: %s: title of a diagnostic item, for example "Checkout fields".
+#: includes/class-dotes-fiscal-onboarding.php:68
+#, php-format
+msgid "Pending: %s."
+msgstr ""
+
+#. translators: 1: steps done, 2: total of steps.
+#: includes/class-dotes-fiscal-onboarding.php:179
+#, php-format
+msgid "Dotes Fiscal: getting started (%1$d of %2$d done)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-list.php:39
+#: includes/class-dotes-fiscal-product-list.php:43
+#: includes/class-dotes-fiscal-product-panel.php:47
+msgid "Fiscal"
+msgstr ""
+
+#. translators: %s: tax classification code (cClassTrib).
+#: includes/class-dotes-fiscal-product-list.php:76
+#, php-format
+msgid "cClassTrib %s"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-list.php:92
+msgid "Filter by fiscal data"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-list.php:94
+msgid "Fiscal data: all"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-list.php:95
+#: templates/tab-support.php:30
+msgid "Missing fiscal data"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-list.php:96
+msgid "Fiscal data complete"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-list.php:97
+msgid "Without tax classification (IBS/CBS)"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-panel.php:104
+msgid "— Not set —"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-panel.php:143
+msgid "Find a code"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-panel.php:162
+msgid "Find a classification"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-panel.php:204
+msgid "(empty fields use the values of the product, except the GTIN)"
+msgstr ""
+
+#. translators: %s: value of the product.
+#: includes/class-dotes-fiscal-product-panel.php:221
+#, php-format
+msgid "Inherits from the product: %s"
+msgstr ""
+
+#. translators: %s: value of the product.
+#: includes/class-dotes-fiscal-product-panel.php:238
+#, php-format
+msgid "Same as the product (%s)"
+msgstr ""
+
+#. translators: %s: value of the product.
+#: includes/class-dotes-fiscal-product-panel.php:238
+msgid "Same as the product"
+msgstr ""
+
+#: includes/class-dotes-fiscal-product-panel.php:320
+msgid "Dotes Fiscal: the product was saved, but check these fiscal fields:"
+msgstr ""
+
+#: includes/class-dotes-fiscal-settings.php:91
+msgid "The CNPJ is not valid (check the digits). It was not saved."
+msgstr ""
+
+#: templates/admin-page.php:52
+msgid "Plugin sections"
+msgstr ""
+
+#: templates/tab-catalog.php:15
+msgid "Catalog"
+msgstr ""
+
+#: templates/tab-catalog.php:19
+msgid "physical products"
+msgstr ""
+
+#: templates/tab-catalog.php:20
+msgid "complete"
+msgstr ""
+
+#: templates/tab-catalog.php:21
+msgid "missing fiscal data"
+msgstr ""
+
+#: templates/tab-catalog.php:24
+msgid "See the products missing fiscal data"
+msgstr ""
+
+#: templates/tab-catalog.php:25
+msgid "All products"
+msgstr ""
+
+#: templates/tab-catalog.php:27
+msgid "Edit one product in its \"Fiscal\" tab (variations have their own fields, and empty ones use the values of the product). To change many at once, select them in the products list and choose Bulk actions > Edit, or use the tool below for a whole category. A variable product counts as complete when the product itself has NCM and origin."
+msgstr ""
+
+#: templates/tab-catalog.php:32
+msgid "Apply to a category"
+msgstr ""
+
+#: templates/tab-catalog.php:32
+msgid "Sets the fields below on every product of a category (and its subcategories). Empty fields are not changed."
+msgstr ""
+
+#: templates/tab-catalog.php:36
+msgid "Category"
+msgstr ""
+
+#: templates/tab-catalog.php:46
+msgid "— Choose a category —"
+msgstr ""
+
+#: templates/tab-catalog.php:78
+msgid "Only fill fields that are empty (keep values already set on each product)"
+msgstr ""
+
+#: templates/tab-catalog.php:81
+msgid "Apply to the category"
+msgstr ""
+
+#: templates/tab-catalog.php:88
+msgid "Find an NCM"
+msgstr ""
+
+#: templates/tab-catalog.php:92
+#: templates/tab-catalog.php:118
+msgid "Code or description"
+msgstr ""
+
+#: templates/tab-catalog.php:93
+msgid "Code or words, for example 9405 or abajur"
+msgstr ""
+
+#: templates/tab-catalog.php:94
+#: templates/tab-catalog.php:120
+msgid "Search"
+msgstr ""
+
+#: templates/tab-catalog.php:97
+#: templates/tab-catalog.php:123
+msgid "Description"
+msgstr ""
+
+#. translators: 1: number of codes, 2: version of the table.
+#: templates/tab-catalog.php:104
+#, php-format
+msgid "Official NCM table of Siscomex embedded in the plugin: %1$s codes, %2$s. Your accountant has the final word on the code of each product."
+msgstr ""
+
+#: templates/tab-catalog.php:106
+msgid "The NCM table is not available: only the format (8 digits) is checked."
+msgstr ""
+
+#: templates/tab-catalog.php:114
+msgid "Find a tax classification (IBS/CBS)"
+msgstr ""
+
+#: templates/tab-catalog.php:114
+msgid "Tax reform (LC 214/2025): the cClassTrib tells how the IBS and the CBS apply to the product. It is not required on the NF-e yet."
+msgstr ""
+
+#: templates/tab-catalog.php:119
+msgid "Code or words, for example 000001 or alimentação"
+msgstr ""
+
+#: templates/tab-catalog.php:123
+msgid "cClassTrib"
+msgstr ""
+
+#. translators: 1: number of classifications, 2: version of the table.
+#: templates/tab-catalog.php:130
+#, php-format
+msgid "Official IBS/CBS classification table of the Receita Federal embedded in the plugin: %1$s classifications, version %2$s. Only classifications for goods are listed. Your accountant has the final word on the classification of each product."
+msgstr ""
+
+#: templates/tab-catalog.php:132
+msgid "The classification table is not available: only the format (6 digits) is checked."
+msgstr ""
+
+#: templates/tab-certificate.php:17
+msgid "Valid"
+msgstr ""
+
+#: templates/tab-certificate.php:18
+msgid "Expired"
+msgstr ""
+
+#: templates/tab-certificate.php:19
+msgid "Password needed"
+msgstr ""
+
+#: templates/tab-certificate.php:20
+msgid "File missing"
+msgstr ""
+
+#: templates/tab-certificate.php:24
+msgid "Current certificate"
+msgstr ""
+
+#: templates/tab-certificate.php:27
+msgid "Expiring soon"
+msgstr ""
+
+#: templates/tab-certificate.php:31
+msgid "Status"
+msgstr ""
+
+#: templates/tab-certificate.php:32
+msgid "Holder"
+msgstr ""
+
+#: templates/tab-certificate.php:33
+#: templates/tab-settings.php:19
+msgid "CNPJ"
+msgstr ""
+
+#: templates/tab-certificate.php:33
+msgid "Not found in the certificate"
+msgstr ""
+
+#: templates/tab-certificate.php:34
+msgid "Valid until"
+msgstr ""
+
+#: templates/tab-certificate.php:35
+msgid "Days left"
+msgstr ""
+
+#: templates/tab-certificate.php:37
+msgid "Issued by"
+msgstr ""
+
+#: templates/tab-certificate.php:39
+#: templates/tab-certificate.php:85
+msgid "Password"
+msgstr ""
+
+#: templates/tab-certificate.php:42
+msgid "From the DOTES_NFE_CERT_SENHA constant in wp-config.php."
+msgstr ""
+
+#: templates/tab-certificate.php:44
+msgid "Has to be typed again: the security keys (salts) of wp-config.php changed, so the stored password no longer opens."
+msgstr ""
+
+#: templates/tab-certificate.php:46
+msgid "Stored encrypted with the security keys of your site."
+msgstr ""
+
+#: templates/tab-certificate.php:56
+msgid "Type the password again"
+msgstr ""
+
+#: templates/tab-certificate.php:58
+msgid "Save password"
+msgstr ""
+
+#: templates/tab-certificate.php:61
+msgid "Remove the certificate and its password from this site?"
+msgstr ""
+
+#: templates/tab-certificate.php:64
+msgid "Remove the certificate"
+msgstr ""
+
+#: templates/tab-certificate.php:71
+msgid "Upload the A1 certificate"
+msgstr ""
+
+#: templates/tab-certificate.php:71
+msgid "Upload a new certificate"
+msgstr ""
+
+#: templates/tab-certificate.php:73
+msgid "The .pfx or .p12 file of your e-CNPJ A1 certificate. It is read right away on this server (nothing is sent anywhere) and stored with a random name in a private folder. A new upload replaces the previous file."
+msgstr ""
+
+#: templates/tab-certificate.php:81
+msgid "Certificate file"
+msgstr ""
+
+#: templates/tab-certificate.php:88
+msgid "The password comes from the DOTES_NFE_CERT_SENHA constant in wp-config.php."
+msgstr ""
+
+#: templates/tab-certificate.php:91
+msgid "Stored encrypted with the security keys of your site. To keep it out of the database, define DOTES_NFE_CERT_SENHA in wp-config.php instead."
+msgstr ""
+
+#: templates/tab-certificate.php:96
+msgid "Upload and check"
+msgstr ""
+
+#: templates/tab-certificate.php:101
+#: templates/tab-support.php:33
+msgid "Private folder"
+msgstr ""
+
+#: templates/tab-certificate.php:104
+msgid "Folder:"
+msgstr ""
+
+#: templates/tab-certificate.php:105
+msgid "(set with DOTES_FISCAL_DIR)"
+msgstr ""
+
+#: templates/tab-certificate.php:107
+msgid "The folder is outside the public folder of the site: the best place."
+msgstr ""
+
+#: templates/tab-certificate.php:110
+msgid "Files of this folder can be downloaded from the web."
+msgstr ""
+
+#: templates/tab-certificate.php:110
+msgid "Your server ignores .htaccess (Nginx does, for example). Do one of these, then check again:"
+msgstr ""
+
+#: templates/tab-certificate.php:112
+msgid "Best: move the folder outside the public folder. Add to wp-config.php, with a path of your server above the site folder, and upload the certificate again:"
+msgstr ""
+
+#: templates/tab-certificate.php:113
+msgid "Or, on Nginx, add this rule to the server block of the site and reload Nginx:"
+msgstr ""
+
+#: templates/tab-certificate.php:118
+msgid "Even safer: define DOTES_FISCAL_DIR in wp-config.php with a folder outside the public folder of the site."
+msgstr ""
+
+#: templates/tab-certificate.php:120
+msgid "The site did not answer the check (some hosts block requests of the site to itself)."
+msgstr ""
+
+#: templates/tab-certificate.php:122
+msgid "Not checked yet. The check asks your own site for a test file of the folder: if it is served, the folder is not protected."
+msgstr ""
+
+#. translators: %s: date and time.
+#: templates/tab-certificate.php:128
+#, php-format
+msgid "Last check: %s."
+msgstr ""
+
+#: templates/tab-diagnostic.php:15
+msgid "Review"
+msgstr ""
+
+#: templates/tab-diagnostic.php:16
+msgid "Fix"
+msgstr ""
+
+#: templates/tab-diagnostic.php:19
+msgid "What any NF-e issuer (Bling, Tiny, eNotas, Dotes NF-e or other) needs from your store. Each line shows what was found and the action that fixes it. Nothing here is sent anywhere: the checks read your own site."
+msgstr ""
+
+#: templates/tab-nfe.php:15
+msgid "NF-e from the order"
+msgstr ""
+
+#: templates/tab-nfe.php:15
+msgid "Issues the NF-e (model 55) from a WooCommerce order, automatically at the order status you choose or with one click."
+msgstr ""
+
+#: templates/tab-nfe.php:16
+msgid "DANFE and XML"
+msgstr ""
+
+#: templates/tab-nfe.php:16
+msgid "DANFE in PDF and the authorized XML, sent to the customer by e-mail and kept in an archive on your server."
+msgstr ""
+
+#: templates/tab-nfe.php:17
+msgid "Background queue"
+msgstr ""
+
+#: templates/tab-nfe.php:17
+msgid "Invoices are sent in the background, with the numbering controlled by the plugin."
+msgstr ""
+
+#: templates/tab-nfe.php:18
+msgid "Cancellation"
+msgstr ""
+
+#: templates/tab-nfe.php:18
+msgid "Cancels an authorized invoice within the legal deadline, from the order screen."
+msgstr ""
+
+#: templates/tab-nfe.php:19
+msgid "Same data as here"
+msgstr ""
+
+#: templates/tab-nfe.php:19
+msgid "Reads the fiscal fields, the company data and the certificate you set in Dotes Fiscal: nothing to type twice."
+msgstr ""
+
+#: templates/tab-nfe.php:20
+msgid "Plain-language errors"
+msgstr ""
+
+#: templates/tab-nfe.php:20
+msgid "SEFAZ rejections explained with what to do."
+msgstr ""
+
+#: templates/tab-nfe.php:25
+msgid "Another plugin by Dotes"
+msgstr ""
+
+#: templates/tab-nfe.php:26
+msgid "Dotes NF-e: issue invoices from your WooCommerce orders"
+msgstr ""
+
+#: templates/tab-nfe.php:27
+msgid "Dotes Fiscal prepares the store for any NF-e issuer you choose, such as Bling, Tiny or eNotas. Dotes NF-e is our own issuer: a separate plugin that sends the invoices to SEFAZ straight from your site, using what you set here."
+msgstr ""
+
+#: templates/tab-nfe.php:29
+msgid "Dotes NF-e is active on this site."
+msgstr ""
+
+#: templates/tab-nfe.php:31
+msgid "Learn about Dotes NF-e"
+msgstr ""
+
+#: templates/tab-nfe.php:45
+msgid "Dotes Fiscal works the same with or without Dotes NF-e, and your data stays where it is if you change issuers."
+msgstr ""
+
+#: templates/tab-settings.php:15
+msgid "Company (issuer)"
+msgstr ""
+
+#: templates/tab-settings.php:15
+msgid "The basics of the company that issues the invoices. They are only stored on your site, for the checklist, the certificate check and the issuer you use."
+msgstr ""
+
+#: templates/tab-settings.php:22
+msgid "Filled in from the certificate when you upload it, if empty."
+msgstr ""
+
+#: templates/tab-settings.php:26
+msgid "State registration (IE)"
+msgstr ""
+
+#: templates/tab-settings.php:29
+msgid "Digits only, or ISENTO."
+msgstr ""
+
+#: templates/tab-settings.php:33
+msgid "Legal name"
+msgstr ""
+
+#: templates/tab-settings.php:40
+msgid "Data"
+msgstr ""
+
+#: templates/tab-settings.php:48
+msgid "Delete the settings and the certificate when the plugin is deleted"
+msgstr ""
+
+#: templates/tab-settings.php:50
+msgid "Removes the settings, the certificate file and its password. The fiscal fields of the products are always kept: they belong to your catalog and your issuer may use them."
+msgstr ""
+
+#: templates/tab-support.php:21
+msgid "Plugin"
+msgstr ""
+
+#: templates/tab-support.php:22
+msgid "WordPress"
+msgstr ""
+
+#: templates/tab-support.php:23
+msgid "WooCommerce"
+msgstr ""
+
+#: templates/tab-support.php:24
+msgid "Order tables (HPOS)"
+msgstr ""
+
+#: templates/tab-support.php:25
+msgid "PHP"
+msgstr ""
+
+#: templates/tab-support.php:26
+msgid "OpenSSL"
+msgstr ""
+
+#: templates/tab-support.php:27
+msgid "Site URL"
+msgstr ""
+
+#: templates/tab-support.php:28
+msgid "NCM table"
+msgstr ""
+
+#: templates/tab-support.php:29
+msgid "Physical products"
+msgstr ""
+
+#: templates/tab-support.php:32
+msgid "Password from constant"
+msgstr ""
+
+#: templates/tab-support.php:34
+msgid "Brazilian Market on WooCommerce"
+msgstr ""
+
+#: templates/tab-support.php:40
+msgid "Where do I find the NCM of a product?"
+msgstr ""
+
+#: templates/tab-support.php:41
+msgid "On the invoices of your suppliers, with your accountant, or in the \"Find an NCM\" search of the Products tab, which uses the official Siscomex table embedded in the plugin."
+msgstr ""
+
+#: templates/tab-support.php:44
+msgid "Do variations need their own fiscal data?"
+msgstr ""
+
+#: templates/tab-support.php:45
+msgid "No. An empty field of a variation uses the value of the product. Fill it only when the variation is different (for example, an LED model with another NCM). The GTIN is the exception: each variation has its own barcode."
+msgstr ""
+
+#: templates/tab-support.php:48
+msgid "I already used Dotes NF-e. Do I lose the fiscal data?"
+msgstr ""
+
+#: templates/tab-support.php:49
+msgid "No. Dotes Fiscal uses the same product fields (_dotes_nfe_*), so everything you filled keeps working."
+msgstr ""
+
+#: templates/tab-support.php:54
+msgid "The password is right, but the certificate does not open."
+msgstr ""
+
+#: templates/tab-support.php:55
+msgid "Many certificates are exported with an old cipher (RC2-40) that OpenSSL 3 refuses. The upload explains how to export it again with AES. Then upload the new file."
+msgstr ""
+
+#: templates/tab-support.php:58
+msgid "Where is the password kept?"
+msgstr ""
+
+#: templates/tab-support.php:59
+msgid "Encrypted in the database with the security keys of your wp-config.php. If you define the DOTES_NFE_CERT_SENHA constant, the plugin uses it and stores nothing. If the security keys change, type the password again in the Certificate tab."
+msgstr ""
+
+#: templates/tab-support.php:62
+msgid "My server is Nginx. Is the certificate safe?"
+msgstr ""
+
+#: templates/tab-support.php:63
+msgid "Nginx ignores .htaccess. The plugin checks it and shows the rule to add, or the DOTES_FISCAL_DIR constant to keep the certificate outside the public folder (the best option)."
+msgstr ""
+
+#: templates/tab-support.php:66
+msgid "Invoices"
+msgstr ""
+
+#: templates/tab-support.php:68
+msgid "Does Dotes Fiscal issue invoices?"
+msgstr ""
+
+#: templates/tab-support.php:69
+msgid "No. It prepares the catalog, the company data and the certificate for the issuer you use. Dotes NF-e, a separate plugin by Dotes, issues invoices with this data."
+msgstr ""
+
+#: templates/tab-support.php:72
+msgid "Does the plugin contact SEFAZ or other services?"
+msgstr ""
+
+#: templates/tab-support.php:73
+msgid "No. It makes no external requests. The only request is to your own site, to check that the private folder is closed."
+msgstr ""
+
+#: templates/tab-support.php:81
+msgid "System"
+msgstr ""
+
+#: templates/tab-support.php:82
+msgid "FAQ"
+msgstr ""
+
+#: templates/tab-support.php:83
+msgid "Pro support"
+msgstr ""
+
+#: templates/tab-support.php:88
+msgid "System information"
+msgstr ""
+
+#: templates/tab-support.php:98
+msgid "Copy system information"
+msgstr ""
+
+#: templates/tab-support.php:99
+msgid "Download as .txt"
+msgstr ""
+
+#: templates/tab-support.php:106
+msgid "Frequent questions"
+msgstr ""
+
+#: templates/tab-support.php:131
+#: templates/tab-support.php:143
+msgid "For Dotes NF-e customers"
+msgstr ""
+
+#: templates/tab-support.php:132
+msgid "Talk directly to the team that builds the plugin"
+msgstr ""
+
+#. translators: %s: plugin name.
+#: templates/tab-support.php:134
+#, php-format
+msgid "Customers of %s send their question or issue from right here, with the site information attached, and get the answer from the Dotes team by email."
+msgstr ""
+
+#: templates/tab-support.php:135
+msgid "Type"
+msgstr ""
+
+#: templates/tab-support.php:136
+msgid "Question"
+msgstr ""
+
+#: templates/tab-support.php:137
+msgid "Subject"
+msgstr ""
+
+#: templates/tab-support.php:138
+msgid "Which NCM for an LED lamp?"
+msgstr ""
+
+#: templates/tab-support.php:139
+msgid "Message"
+msgstr ""
+
+#: templates/tab-support.php:140
+msgid "Some of my products have LED built in and others use a bulb…"
+msgstr ""
+
+#: templates/tab-support.php:141
+msgid "Attach the system information"
+msgstr ""
+
+#: templates/tab-support.php:142
+msgid "Send to the team"
+msgstr ""
+
+#: templates/tab-support.php:144
+msgid "Answer from the team within 2 business days"
+msgstr ""
+
+#: templates/tab-support.php:145
+msgid "The people who build the plugin answer, not a bot."
+msgstr ""
+
+#: templates/tab-support.php:146
+msgid "Priority in the queue"
+msgstr ""
+
+#: templates/tab-support.php:147
+msgid "Customer tickets are answered first."
+msgstr ""
+
+#: templates/tab-support.php:148
+msgid "Site information in one click"
+msgstr ""
+
+#: templates/tab-support.php:149
+msgid "Versions, theme and plugins go along, if you want: no back-and-forth emails."
+msgstr ""
+
+#: templates/tab-support.php:150
+msgid "Help with setup"
+msgstr ""
+
+#: templates/tab-support.php:151
+msgid "From the first setup to the specific cases of your store."
+msgstr ""
+
+#: templates/tab-support.php:152
+msgid "Automatic updates"
+msgstr ""
+
+#: templates/tab-support.php:153
+msgid "Fixes and new features arrive through the WordPress dashboard."
+msgstr ""
+
+#. translators: %s: plugin name.
+#: templates/tab-support.php:155
+#, php-format
+msgid "Learn about %s"
+msgstr ""
+
+#: templates/tab-support.php:156
+msgid "Quick answer"
+msgstr ""
+
+#: templates/tab-support.php:157
+msgid "The most common questions are already answered in the FAQ."
+msgstr ""
+
+#: templates/tab-support.php:158
+msgid "See the FAQ"
+msgstr ""
+
+#: templates/tab-support.php:159
+msgid "Community forum"
+msgstr ""
+
+#: templates/tab-support.php:160
+msgid "Free and public, on WordPress.org. Include the information from the System tab in your message."
+msgstr ""
+
+#: templates/tab-support.php:161
+msgid "Open the forum"
+msgstr ""
+
+#: assets/js/admin-page.js:154
+msgid "Unsaved changes"
+msgstr ""
+
+#: assets/js/admin-page.js:181
+msgid "Previous tabs"
+msgstr ""
+
+#: assets/js/admin-page.js:181
+msgid "Next tabs"
+msgstr ""
+
+#: assets/js/admin-tools.js:33
+msgid "Counting…"
+msgstr ""
+
+#: assets/js/admin-tools.js:36
+msgid "Could not count the products."
+msgstr ""
+
+#. translators: 1: number of products, 2: number missing fiscal data.
+#: assets/js/admin-tools.js:41
+#, js-format
+msgid "%1$d product (%2$d missing fiscal data)"
+msgid_plural "%1$d products (%2$d missing fiscal data)"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/admin-tools.js:49
+#: assets/js/admin-tools.js:64
+msgid "Something went wrong. Try again."
+msgstr ""
+
+#. translators: 1: products processed, 2: total.
+#: assets/js/admin-tools.js:56
+#, js-format
+msgid "Working… %1$d of %2$d"
+msgstr ""
+
+#. translators: %d: number of products.
+#: assets/js/admin-tools.js:61
+#, js-format
+msgid "Done: %d product updated."
+msgid_plural "Done: %d products updated."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products.
+#: assets/js/admin-tools.js:84
+#, js-format
+msgid "Apply these fiscal fields to %d product?"
+msgid_plural "Apply these fiscal fields to %d products?"
+msgstr[0] ""
+msgstr[1] ""
+
+#: assets/js/admin-tools.js:88
+msgid "Working…"
+msgstr ""
+
+#: assets/js/admin-tools.js:105
+msgid "No code found."
+msgstr ""
+
+#: assets/js/admin-tools.js:135
+msgid "No classification found."
+msgstr ""
+
+#: assets/js/admin-tools.js:192
+msgid "System information copied."
+msgstr ""
+
+#: assets/js/admin-tools.js:196
+#: assets/js/admin-tools.js:199
+msgid "Copy the system information:"
+msgstr ""

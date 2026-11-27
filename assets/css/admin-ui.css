@@ -1,0 +1,395 @@
+/**
+ * Dotes Fiscal - settings page shell shared with the other Dotes plugins:
+ * header (Dotes logo, plugin name, version and status), tab navigation, tab fade,
+ * save bar, settings sections and the feature cards of the "Pro" tab.
+ */
+
+/* ---------- Header ---------- */
+.dotes-fiscal-page .dotes-header {
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 14px 20px;
+    margin: 20px 0 24px;
+    padding: 20px 24px;
+    overflow: hidden;
+    border: 1px solid #e4e1f5;
+    border-radius: 14px;
+    background: #fff;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px -12px rgba(76, 29, 149, .18);
+}
+
+.dotes-fiscal-page .dotes-header::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    left: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #7c3aed 0%, #4f46e5 60%, #0ea5e9 100%);
+}
+
+.dotes-fiscal-page .dotes-header__brand {
+    display: inline-flex;
+    flex: none;
+    line-height: 0;
+}
+
+.dotes-fiscal-page .dotes-header__brand:focus-visible {
+    outline: 2px solid #7c3aed;
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.dotes-fiscal-page .dotes-header__brand img {
+    width: 96px;
+    height: auto;
+}
+
+.dotes-fiscal-page .dotes-header__divider {
+    flex: none;
+    width: 1px;
+    height: 40px;
+    background: #e4e1f5;
+}
+
+.dotes-fiscal-page .dotes-header__title {
+    flex: 1;
+    min-width: 220px;
+}
+
+.dotes-fiscal-page .dotes-header__title h1 {
+    margin: 0;
+    padding: 0;
+    color: #1e1b4b;
+    font-size: 22px;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -.01em;
+}
+
+.dotes-fiscal-page .dotes-header__title p {
+    margin: 4px 0 0;
+    color: #646970;
+    font-size: 13px;
+}
+
+.dotes-fiscal-page .dotes-header__meta {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.dotes-fiscal-page .dotes-header__version {
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: #f3f4f6;
+    color: #50575e;
+    font-size: 12px;
+    font-weight: 600;
+    font-variant-numeric: tabular-nums;
+}
+
+.dotes-fiscal-page .dotes-header__status {
+    padding: 5px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+}
+
+.dotes-fiscal-page .dotes-header__status.is-pro {
+    background: #ede9fe;
+    color: #5b21b6;
+}
+
+.dotes-fiscal-page .dotes-header__status.is-pro::before {
+    content: "★ ";
+}
+
+.dotes-fiscal-page .dotes-header__status.is-upgrade {
+    background: #7c3aed;
+    color: #fff;
+}
+
+.dotes-fiscal-page .dotes-header__status.is-upgrade:hover,
+.dotes-fiscal-page .dotes-header__status.is-upgrade:focus {
+    background: #6d28d9;
+    color: #fff;
+}
+
+.dotes-fiscal-page .dotes-header__status.is-ok {
+    background: #e7f5ec;
+    color: #116329;
+}
+
+.dotes-fiscal-page .dotes-header__status.is-off {
+    background: #f0f0f1;
+    color: #50575e;
+}
+
+.dotes-fiscal-page .dotes-header__status.is-warning {
+    background: #fcf3e6;
+    color: #8a4b00;
+}
+
+@media (max-width: 600px) {
+    .dotes-fiscal-page .dotes-header {
+        padding: 18px 16px;
+    }
+
+    .dotes-fiscal-page .dotes-header__divider {
+        display: none;
+    }
+
+    .dotes-fiscal-page .dotes-header__title {
+        flex-basis: 100%;
+    }
+}
+
+/* ---------- Tabs: fade between tabs (admin-page.js), no movement ---------- */
+@keyframes dotes-fiscal-tab-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+.dotes-fiscal-page .tab-content.active {
+    animation: dotes-fiscal-tab-fade-in .18s ease-out;
+}
+
+.dotes-fiscal-page .tab-content.is-leaving {
+    opacity: 0;
+    transition: opacity .12s ease-in;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .dotes-fiscal-page .tab-content.active { animation: none; }
+    .dotes-fiscal-page .tab-content.is-leaving { transition: none; }
+}
+
+.dotes-fiscal-page .dotes-tabs-nav .dotes-tab-emoji {
+    margin-right: 4px;
+}
+
+/* ---------- Save bar (sticky at the bottom of the tab) ---------- */
+.dotes-fiscal-page .dotes-savebar {
+    position: sticky;
+    bottom: 0;
+    z-index: 20;
+    display: flex;
+    justify-content: flex-end;
+    margin: 24px -20px -20px;
+    padding: 12px 20px;
+    border-top: 1px solid #dcdcde;
+    background: rgba(255, 255, 255, .96);
+    box-shadow: 0 -6px 16px -12px rgba(0, 0, 0, .25);
+}
+
+.dotes-fiscal-page .dotes-savebar .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.dotes-fiscal-page .dotes-savebar .dashicons {
+    margin-top: 0;
+    font-size: 18px;
+    width: 18px;
+    height: 18px;
+}
+
+/* ---------- Settings sections ---------- */
+.dotes-fiscal-page .dotes-fiscal-intro {
+    max-width: 760px;
+    margin: 0 0 16px;
+    color: #50575e;
+}
+
+.dotes-fiscal-page .dotes-fiscal-section {
+    margin: 0 0 24px;
+    border: 1px solid #e1e5e9;
+    border-radius: 8px;
+    background: #fff;
+}
+
+.dotes-fiscal-page .dotes-fiscal-section > h3 {
+    margin: 0;
+    padding: 16px 20px;
+    border-bottom: 1px solid #e9ecef;
+    border-radius: 8px 8px 0 0;
+    background: #f8f9fa;
+    color: #2c3e50;
+    font-size: 15px;
+}
+
+.dotes-fiscal-page .dotes-fiscal-section > h3 .dashicons {
+    margin-right: 6px;
+    color: #2271b1;
+}
+
+.dotes-fiscal-page .dotes-fiscal-section > p.dotes-fiscal-section__intro {
+    margin: 0;
+    padding: 12px 20px 0;
+    color: #50575e;
+}
+
+.dotes-fiscal-page .dotes-fiscal-section > .form-table {
+    margin: 0;
+    width: 100%;
+}
+
+/* ---------- "Pro" tab with the add-on: feature cards ---------- */
+.dotes-fiscal-page .dotes-fiscal-pro-overview {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 14px;
+    margin: 0 0 24px;
+}
+
+.dotes-fiscal-page .dotes-fiscal-pro-card {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px;
+    border: 1px solid #dcdcde;
+    border-radius: 8px;
+    background: #fff;
+    color: #1d2327;
+    text-decoration: none;
+}
+
+.dotes-fiscal-page a.dotes-fiscal-pro-card:hover,
+.dotes-fiscal-page a.dotes-fiscal-pro-card:focus {
+    border-color: #2271b1;
+    color: #1d2327;
+}
+
+.dotes-fiscal-page .dotes-fiscal-pro-card .dashicons {
+    color: #2271b1;
+    font-size: 22px;
+    width: 22px;
+    height: 22px;
+}
+
+.dotes-fiscal-page .dotes-fiscal-pro-card span:not(.dashicons) {
+    color: #50575e;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ---------- Tab navigation: one line that scrolls sideways (admin-page.js adds the arrows) ---------- */
+.dotes-fiscal-page nav.dotes-tabs-nav {
+    position: relative;
+    display: block;
+    border-bottom: 0;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav ul {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: flex-end;
+    margin: 0;
+    padding: 8px 0 0;
+    overflow-x: auto;
+    overflow-y: hidden;
+    list-style: none;
+    scrollbar-width: none;
+    /* The base line stays under the tabs while they scroll; the active tab covers it. */
+    box-shadow: inset 0 -1px 0 #ccc;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav ul::-webkit-scrollbar {
+    display: none;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav li {
+    flex: none;
+    margin: 0;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav li:first-child a {
+    margin-left: 0;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav a {
+    top: 0;
+    margin-bottom: 1px;
+    white-space: nowrap;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav a.active {
+    top: 0;
+    margin-bottom: 0;
+    padding: 13px 22px 14px;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav a:focus-visible {
+    outline: 2px solid #7c3aed;
+    outline-offset: -2px;
+    box-shadow: none;
+}
+
+/* Arrows and fades, shown only on the side with more tabs. */
+.dotes-fiscal-page .dotes-tabs-scroll {
+    position: absolute;
+    z-index: 3;
+    top: 8px;
+    bottom: 1px;
+    display: none;
+    align-items: center;
+    width: 52px;
+    padding: 0;
+    border: 0;
+    color: #1e1b4b;
+    cursor: pointer;
+}
+
+.dotes-fiscal-page .dotes-tabs-scroll.is-prev {
+    left: 0;
+    justify-content: flex-start;
+    background: linear-gradient(90deg, #f0f0f1 45%, rgba(240, 240, 241, 0));
+}
+
+.dotes-fiscal-page .dotes-tabs-scroll.is-next {
+    right: 0;
+    justify-content: flex-end;
+    background: linear-gradient(270deg, #f0f0f1 45%, rgba(240, 240, 241, 0));
+}
+
+.dotes-fiscal-page .dotes-tabs-scroll .dashicons {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #dcdcde;
+    border-radius: 50%;
+    background: #fff;
+    box-shadow: 0 2px 6px rgba(30, 27, 75, .15);
+    font-size: 18px;
+    transition: transform .15s ease, box-shadow .15s ease;
+}
+
+.dotes-fiscal-page .dotes-tabs-scroll:hover .dashicons,
+.dotes-fiscal-page .dotes-tabs-scroll:focus-visible .dashicons {
+    border-color: #7c3aed;
+    color: #7c3aed;
+    box-shadow: 0 4px 10px rgba(124, 58, 237, .25);
+    transform: scale(1.06);
+}
+
+.dotes-fiscal-page .dotes-tabs-scroll:focus-visible {
+    outline: none;
+}
+
+.dotes-fiscal-page nav.dotes-tabs-nav.can-prev .dotes-tabs-scroll.is-prev,
+.dotes-fiscal-page nav.dotes-tabs-nav.can-next .dotes-tabs-scroll.is-next {
+    display: flex;
+}
+
+.dotes-fiscal-page .dotes-tab-content > form > .tab-content,
+.dotes-fiscal-page .dotes-tab-content > .tab-content {
+    position: relative;
+}
